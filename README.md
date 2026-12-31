@@ -70,7 +70,7 @@ curl -X POST -H "Content-Type: application/json" -d "{\"message\": \"Who are you
 In order to run this application, you will need:
 
 - Node.js 20.6 or higher
-- [pnpm](https://pnpm.io/installation)
+- pnpm 12.31.0: install it with `npm install -g pnpm@12.31.0`, or use [Corepack](https://github.com/nodejs/corepack) 0.34.6 or newer (needs Node.js 20.10 or higher). The Corepack bundled with older Node.js 20 releases cannot start this pnpm version.
 - An OpenAI API key ([How to get it?](#how-to-get-openai-api-key-value))
 
 <br/><br/>

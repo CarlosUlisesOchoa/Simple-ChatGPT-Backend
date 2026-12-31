@@ -1,0 +1,4 @@
+# pnpm fails the install when a dependency's build script has not been reviewed.
+allowBuilds:
+  # Install-time telemetry pulled in by swagger-ui-dist; not needed at runtime.
+  '@scarf/scarf': false

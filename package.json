@@ -3,16 +3,17 @@
   "version": "1.1.0",
   "description": "",
   "main": "index.js",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
-    "start": "echo Error: you should specify the environment, e.g. \"npm run start:dev\" or \"npm run start:prod\" && exit 1",
-    "start:dev": "npm run dev",
-    "start:prod": "npm run prod",
+    "start": "echo Error: you should specify the environment, e.g. \"pnpm run start:dev\" or \"pnpm run start:prod\" && exit 1",
+    "start:dev": "pnpm run dev",
+    "start:prod": "pnpm run prod",
     "server-dev": "nodemon --exec \"node --env-file .env\" ./dist/index.js",
     "server-prod": "node --env-file .env ./dist/index.js",
-    "dev": "cross-env NODE_ENV=development npm run dev-cmd",
-    "dev-cmd": "npm run build && concurrently \"npm run tsc-watch\" \"npm run server-dev\"",
-    "prod": "cross-env NODE_ENV=production npm run prod-cmd",
-    "prod-cmd": "npm run build && npm run server-prod",
+    "dev": "cross-env NODE_ENV=development pnpm run dev-cmd",
+    "dev-cmd": "pnpm run build && concurrently \"pnpm run tsc-watch\" \"pnpm run server-dev\"",
+    "prod": "cross-env NODE_ENV=production pnpm run prod-cmd",
+    "prod-cmd": "pnpm run build && pnpm run server-prod",
     "tsc-watch": "tsc --watch",
     "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -25,18 +26,18 @@
     "@types/node": "^20.11.30",
     "@types/swagger-jsdoc": "^6.0.4",
     "@types/swagger-ui-express": "^4.1.8",
-    "concurrently": "^8.2.2",
+    "concurrently": "^9.2.5",
     "cross-env": "^10.1.0",
     "eslint": "^8.57.0",
-    "nodemon": "^3.1.11",
+    "nodemon": "^3.1.15",
     "prettier": "^3.2.5",
     "standard": "^17.1.0",
     "typescript": "^5.4.3"
   },
   "dependencies": {
-    "express": "5.0.0",
+    "express": "5.3.0",
     "openai": "^6.9.1",
-    "swagger-jsdoc": "^6.2.8",
+    "swagger-jsdoc": "~6.2.8",
     "swagger-ui-express": "^5.0.1"
   }
 }
